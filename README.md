@@ -3,6 +3,8 @@ The E-Commerce Retail Sales Analysis project focuses on analysing retail transac
 E-Commerce Data Preprocessing 
 ## 1. Overview
   Preprocessing steps applied to the E-Commerce Retail Transactions dataset .
+### Data Source: Kaggle - E-Commerce Retail Transactions Dataset
+### Columns in raw file :   Order_ID ,Customer_ID, Customer_Name, Order_Date, Product_Category, Product_Name, Quantity, Unit_Price, Discount_Percent, Payment_Method, Shipping_City, Country, Customer_Rating.
 
 | Item | Raw File | Cleaned File |
 | --- | --- | --- |
