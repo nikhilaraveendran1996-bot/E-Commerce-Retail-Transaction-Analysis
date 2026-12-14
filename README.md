@@ -46,9 +46,34 @@ E-Commerce Data Preprocessing
 | Duplicate Order IDs | 0 |
 | Negative or zero quantity | 0 |
 | Payment methods | 6 consistent values |
-| Countries | 7 consistent values |
-| Total Price $ formula check | 0 mismatches |
+## E-Commerce Sales Dashboard - Power BI
 
 
-## Tools Used
-Microsoft Excel
+This Power BI dashboard analyzes E-Commerce sales data to track revenue, orders, customer ratings, and product performance. It helps to identify top-selling products, highest-rated products, and sales trends by country, year, and product category.
+
+**Tools Used:** Power BI Desktop | Power Query | DAX 
+
+
+##  Step 1: Data Cleaning (Power Query)
+1. Open Power BI > `Get Data` > Select Excel file
+2. Open `Power Query Editor` > `Transform Data`
+
+4. Clicked `Close & Apply`
+## Step 2: DAX Measures Created
+
+
+Total Revenue = SUM('Sales'[Total Revenue])
+
+Total Orders = COUNT('Sales'[Order ID])
+
+Total Quantity = SUM('Sales'[Quantity])
+
+Average Rating = AVERAGE('Sales'[Customer Rating])
+
+Average Order Value = DIVIDE([Total Revenue], [Total Orders])
+
+Total Customers = DISTINCTCOUNT('Sales'[Customer Name])
+
+  Step 3: Slicers (Filters)Insert > Slicer > Drag Year > Style = Tile > Orientation = HorizontalResult: [ 2024 ] [ 2025 ] [ 2026 ] in one lineInsert > Slicer > Drag Country > Style = Dropdown
+Step 4: Highest Rated ProductInsert > Table > Drag Product Name, Customer RatingChange Customer Rating aggregation from Sum to AverageClick dropdown on Rating in Columns > Select AverageClick Average of Customer Rating header 2 times to sort High to Low ↓Filters > Top N > Top 1 By Average of Customer Rating
+Step 5: Other Visuals CreatedLine Chart: Total Revenue by Month / YearDonut Chart: Orders by Order Status (Delivered, Shipped, Cancelled)Map: Orders by CountryBar Chart: Total Revenue by Product NameBar Chart: Orders by Payment MethodCard Visuals: Total Revenue, Total Orders, Average Rating, Total Customers
