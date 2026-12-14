@@ -78,4 +78,5 @@ Total Customers = DISTINCTCOUNT('Sales'[Customer Name])
 ### Step 4: Highest Rated ProductInsert > Table > Drag Product Name, Customer RatingChange Customer Rating aggregation from Sum to AverageClick dropdown on Rating in Columns > Select AverageClick Average of Customer Rating header 2 times to sort High to Low ↓Filters > Top N > Top 1 By Average of Customer Rating
 ### Step 5: Other Visuals CreatedLine Chart: Total Revenue by Month / YearDonut Chart: Orders by Order Status (Delivered, Shipped, Cancelled)Map: Orders by CountryBar Chart: Total Revenue by Product NameBar Chart: Orders by Payment MethodCard Visuals: Total Revenue, Total Orders, Average Rating, Total Customers
    ## 📸 Screenshot
+   E-Commerce Dashboard.png
    
