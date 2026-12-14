@@ -56,7 +56,9 @@ This Power BI dashboard analyzes E-Commerce sales data to track revenue, orders,
 
 ##  Step 1: Data Cleaning (Power Query)
 1. Open Power BI > `Get Data` > Select Excel file
-2. Open `Power Query Editor` > `Transform Data`
+2.  create new Table DateTable = ADDCOLUMNS(CALENDAR(DATE(2024,1,1), DATE(2026,12,31)), Year", YEAR([Date]),
+    "Month No", MONTH([Date])) 
+3. Open `Power Query Editor` > `Transform Data`
 
 4. Clicked `Close & Apply`
 ## Step 2: DAX Measures Created
